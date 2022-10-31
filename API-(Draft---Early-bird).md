@@ -1,7 +1,7 @@
 baseUrl, or API host URL: https://www.chefsteps.com
 
 
-endpoints = 
+'User' endpoints = 
 
 {
 
