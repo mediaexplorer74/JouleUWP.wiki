@@ -1,4 +1,4 @@
-# Joule Protocol. Interfacing
+# Joule Protocol and Interfacing
 
 The goal is to establish open documentation of the Joule protocol and interfaces so 3rd parties can interact with the Joule.  There could be some security ramifications as the Joule is NOT a local only device (it does take commands from the chefsteps servers).  The Joule itself does not seem to have any publicly exposed ports however, so even if there was a security flaw the chefsteps team could block it relatively easily.  There is little	reason for chefsteps to try and interfere with this process, and previously they had a 'developer signup' which would seem to indicate wanting to support this in the future.   For now it seems ChefSteps is WAY to busy to offer any assistance, documentation, development endpoints or test options (or their development program they had a signup for).  We have reached out a few times without luck.
 
