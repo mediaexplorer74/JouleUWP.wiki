@@ -1,4 +1,6 @@
-baseUrl, or API host URL: https://www.chefsteps.com
+# API (Draft Early bird)
+
+BaseUrl, or API host URL: https://www.chefsteps.com
 
 
 'User' endpoints = 
